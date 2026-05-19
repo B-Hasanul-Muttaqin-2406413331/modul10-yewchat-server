@@ -15,3 +15,6 @@ npm i
 ```bash
 npm start
 ```
+
+# commit 3.1
+![alt text](image.png)
